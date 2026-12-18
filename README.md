@@ -41,8 +41,8 @@ flowchart LR
 You need Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/movie-recommender-system.git
-cd movie-recommender-system
+git clone https://github.com/RafayAhmed817/Movie_Recommender_System.git
+cd Movie_Recommender_System
 python -m venv venv
 venv\Scripts\activate        # macOS/Linux: source venv/bin/activate
 pip install -r requirements.txt
@@ -56,7 +56,7 @@ For a quick check in the terminal, without the web app, run `python recommender.
 ## 📁 Project structure
 
 ```
-movie-recommender-system/
+Movie_Recommender_System/
 ├── app.py                 # Streamlit web app
 ├── recommender.py         # Data cleaning, model and recommend()
 ├── notebooks/
